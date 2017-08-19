@@ -11,5 +11,5 @@ There are already many encrypted messaging platforms, but **iota1k** is unique i
 ### Value transfers
 IOTA is of course a crypto-currency that allows users to exchange digital currency. Though **iota1k** does not yet support transferring IOTAs between users, it is definitely a high priority feature that will be coming soon.
 
-### Get started
+## Get started
 To start using **iota1k** all you need is an [IOTA seed](https://iotasupport.com/gui-newseed.shtml) and an [IOTA node](https://iotasupport.com/lightwallet.shtml#list) to connect to.
