@@ -1,0 +1,17 @@
+# About iota1k
+
+iota1k is a completely free, distributed private messaging app that uses the IOTA Tangle to exchange messages between users. All communication is automatically encrypted using quantum resistant NTRU-based encryption. 
+
+# Why iota1k
+
+## Privacy
+There are already many encrypted messaging platforms, but **iota1k** is unique in that it uses a completely open source, peer-to-peer, community-based technology - the [IOTA Tangle ](https://learn.iota.org/faq/tangle) - as the storage and delivery infrastructure. This means that there is no commercial entity that has control over or access to your communications. There are no central servers and almost all meta-data - information about who is sending messages to who - is kept private.
+
+## Free
+**iota1k** will always be free.
+
+## Value transfers
+IOTA is of course a crypto-currency that allows users to exchange digital currency. Though **iota1k** does not yet support transferring IOTAs between users, it is definitely a high priority feature that will be coming soon.
+
+## Get started
+To start using **iota1k** all you need is an [IOTA seed](https://iotasupport.com/gui-newseed.shtml) and an [IOTA node](https://iotasupport.com/lightwallet.shtml#list) to connect to.
