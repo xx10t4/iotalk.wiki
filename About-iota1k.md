@@ -17,4 +17,5 @@ To start using **iota1k** all you need is an [IOTA seed](https://iotasupport.com
 1. Download the latest release https://github.com/xx10t4/iota1k/releases
 2. Install as appropriate for your operating system
 3. Log in with an IOTA seed
-4. Create an Account
+4. Add node host and port in Settings
+5. Create an Account
