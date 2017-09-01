@@ -15,6 +15,6 @@ IOTA is of course a crypto-currency that allows users to exchange digital curren
 To start using **iota1k** all you need is an [IOTA seed](https://iotasupport.com/gui-newseed.shtml) and an [IOTA node](https://iotasupport.com/lightwallet.shtml#list) to connect to.
 
 1. Download the latest release https://github.com/xx10t4/iota1k/releases
-2. Install as appropriate for your operating system.
-3. Log in with an IOTA seed.
+2. Install as appropriate for your operating system
+3. Log in with an IOTA seed
 4. Create an Account
