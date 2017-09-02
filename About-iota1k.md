@@ -18,4 +18,4 @@ To start using **iota1k** all you need is an [IOTA seed](https://iotasupport.com
 2. Install as appropriate for your operating system
 3. Log in with an IOTA seed
 4. Add node host and port in Settings
-5. Create an Account
+5. Create an Account and share your Account address with other users to begin sending messages.
