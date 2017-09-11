@@ -8,7 +8,7 @@ At this early stage it would be a good idea to ONLY use seeds that have no balan
 
 ### How does iota1k work?
 
-When you create an account in iota1k, there is an NTRU public/private key pair created on the the machine that you are using. NTRU is generally considered to be a quantum-resistant encryption technology. Both keys are stored in an encrypted file on that machine. The seed that you used to log in to iota1k is the encryption key for the file, so the private key is only usable by the owner of that seed. The public key is then published on the Tangle as a transaction bundle. The transactions are sent to the first address of the seed and tagged with a 27-tryte findprint of the public key. This 27-tryte fingerprint is the part of your iota1k account address after the "@" character and is how other iota1k users can send message to you.  
+When you create an account in iota1k, there is an NTRU public/private key pair created on the the machine that you are using. NTRU is generally considered to be a quantum-resistant encryption technology. Both keys are stored in an encrypted file on that machine. The seed that you used to log in to iota1k is the encryption key for the file, so the private key is only usable by the owner of that seed. The public key is then published on the Tangle as a transaction bundle. The transactions are sent to the first address of the seed and tagged with a 27-tryte findprint of the public key. This 27-tryte fingerprint is the part of your iota1k account address after the "@" character and is how other iota1k users can send messages to you.  
 
 ### How can I see the transactions that iota1k creates?
 
