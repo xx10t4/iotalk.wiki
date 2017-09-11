@@ -27,4 +27,6 @@ Right now this is a little tricky unless you have development skills, but it is 
 
 This is possible but complicated. All account, contact and message data is stored in encrypted files on the machine. If you copied those files file to another machine that had iota1k installed, you could then login on that other machine and see your account, contacts and messages.
 
-**The roadmap includes plans to allow users to sync their accounts across multiple machines.**
+More information is at https://github.com/xx10t4/iota1k/wiki/User-data
+
+**The roadmap includes plans to allow users to easily sync their accounts across multiple machines.**
