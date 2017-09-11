@@ -4,7 +4,7 @@ No, sending messages does not use IOTAs. You can use a seed that has zero balanc
 
 At this early stage it would be a good idea to ONLY use seeds that have no balance, just because this is new software. iota1k uses the same platform ([Electron](https://electron.atom.io/)), the same javascript libraries (iota.lib.js, iota.crypto.js, ccurl.interface.js) and the same ccurl implementation (https://github.com/iotaledger/ccurl) that the official wallet uses, so it should be just as safe as the wallet. But since iota1k does not require a balance, there is no need to use a seed that has a balance.
 
-**The roadmap includes plans to allow users to send IOTAs to contacts in the app, but sending messages will always be free.**
+**The roadmap includes plans to allow users to send IOTAs to contacts in the app. Sending messages will always be free.**
 
 ### How does iota1k work?
 
