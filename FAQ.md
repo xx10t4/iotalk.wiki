@@ -17,9 +17,11 @@ When you create an account in iota1k, there is an NTRU public/private key pair c
 
 ### How can I see the transactions that iota1k creates?
 
-Right now this is a little tricky unless you have development skills, but it is possible. Currently all transactions - the public key and all messages to that account - are sent to first tangle address that is associated with the seed. So you could login to another app, such as the official wallet, and generate a 'receive address'. This will be the same address that all iota1k transactions will be attached to. You can then use a tool like iota.tips to search for that address to see all the transactions.
+Creating an account in iota1k creates a transaction bundle that holds the account public key. This bundle can be found by searching Tangle transaction tags for the 27 character string that is to the right of the "@" character in the account address. One online tool for this is https://thetangle.org
 
-**The roadmap includes plans make this information more accessible from within iota1k.**
+Currently all messages to an account are attached to the same address that the public key is attached to. So using the same tools at https://thetangle.org you can search for transactions by the Tangle address of the public key. 
+
+**The roadmap includes plans to shuffle addresses used for sending messages so they cannot be searched for in this manner. This will reduce somewhat the amount of meta-data that is exposed. Public keys will of course continue to be searchable by tag because that their entire point**
 
 ***
 
