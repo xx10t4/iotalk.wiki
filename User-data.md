@@ -2,9 +2,9 @@ All user data - accounts, contacts, messages, and configuration - is stored in e
 
 The location of the files varies depending on your operating system:
 
-* **Windows:** C:\Users\<you>\AppData\Local\iota1k
-* **Linux:** ~/.config/iota1k
-* **Mac OS:** ~/Library/Application Support/iota1k
+* **Windows:** C:\Users\<you>\AppData\Roaming\iotalk
+* **Linux:** ~/.config/iotalk
+* **Mac OS:** ~/Library/Application Support/iotalk
 
 For each seed that anyone has used to login to iota1k on your computer, there will be 4 files with an 81-character name. For example:
 
