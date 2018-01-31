@@ -2,7 +2,7 @@ All user data - accounts, contacts, messages, and configuration - is stored in e
 
 The location of the files varies depending on your operating system:
 
-* **Windows:** C:\Users\<you>\AppData\Roaming\iotalk
+* **Windows:** C:\Users\\<you>\AppData\Roaming\iotalk
 * **Linux:** ~/.config/iotalk
 * **Mac OS:** ~/Library/Application Support/iotalk
 
