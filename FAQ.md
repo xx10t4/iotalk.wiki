@@ -1,34 +1,32 @@
-### Does iota1k use IOTAs to send messages?
+### Does iotalk use IOTAs to send messages?
 
 No, sending messages does not use IOTAs. You can use a seed that has zero balance to send messages. 
 
-At this early stage it would be a good idea to ONLY use seeds that have no balance, just because this is new software. iota1k uses the same platform ([Electron](https://electron.atom.io/)), the same javascript libraries (iota.lib.js, iota.crypto.js, ccurl.interface.js) and the same ccurl implementation (https://github.com/iotaledger/ccurl) that the official wallet uses, so it should be just as safe as the wallet. But since iota1k does not require a balance, there is no need to use a seed that has a balance.
+At this early stage it would be a good idea to ONLY use seeds that have no balance, just because this is new software. iotalk uses the same platform ([Electron](https://electron.atom.io/)), the same javascript libraries (iota.lib.js, iota.crypto.js, ccurl.interface.js) and the same ccurl implementation (https://github.com/iotaledger/ccurl) that the official wallet uses, so it should be just as safe as the wallet. But since iotalk does not require a balance, there is no need to use a seed that has a balance.
 
 **The roadmap includes plans to allow users to send IOTAs to contacts in the app. Sending messages will always be free.**
 
 ***
 
-### How does iota1k work?
+### How does iotalk work?
 
-When you create an account in iota1k, there is an NTRU public/private key pair created on the the machine that you are using. NTRU is generally considered to be a quantum-resistant encryption technology. Both keys are stored in an encrypted file on that machine. The seed that you used to log in to iota1k is the encryption key for the file, so the private key is only usable by the owner of that seed. The public key is then published on the Tangle as a transaction bundle. The transactions are sent to the first address of the seed and tagged with a 27-tryte findprint of the public key. This 27-tryte fingerprint is the part of your iota1k account address after the "@" character and is how other iota1k users can send messages to you.  
+When you create an account in iotalk, there is an NTRU public/private key pair created on the the machine that you are using. NTRU is generally considered to be a quantum-resistant encryption technology. Both keys are stored in an encrypted file on that machine. The seed that you used to log in to iotalk is the encryption key for the file, so the private key is only usable by the owner of that seed. The public key is then published on the Tangle as a transaction bundle. The public key is hashed using the ccurl function to come up with a Tangle address. This way the address itself serves as a fingerprint or checksum of the public key. Only one valid public key can ever be published at any given Tangle address. The public key transactions are also tagged with the first 27 trytes of the address. This 27 tryte tag is the part of your iota1k account address after the "@" character and is how other iotalk users can find your key in order to send messages to you.  
 
 
 ***
 
-### How can I see the transactions that iota1k creates?
+### How can I see the transactions that iotalk creates?
 
-Creating an account in iota1k creates a transaction bundle that holds the account public key. This bundle can be found by searching Tangle transaction tags for the 27 character string that is to the right of the "@" character in the account address. One online tool for this is https://thetangle.org
+Creating an account in iotalk creates a transaction bundle that holds the account public key. This bundle can be found by searching Tangle transaction tags for the 27 character string that is to the right of the "@" character in the account address. One online tool for this is https://thetangle.org
 
-Currently all messages to an account are attached to the same address that the public key is attached to. So using the same tools at https://thetangle.org you can search for transactions by the Tangle address of the public key. 
-
-**The roadmap includes plans to shuffle addresses used for sending messages so they cannot be searched for in this manner. This will reduce somewhat the amount of meta-data that is exposed. Public keys will of course continue to be searchable by tag because that their entire point**
+All message between users use MAM, which creates a new address for each message sent. This address is stored as metadata in iotalk but is not currently available for users to access. A future enhancement to allow users to view this information is on the roadmap.  
 
 ***
 
 ### Can I access my messages from another machine?
 
-This is possible but complicated. All account, contact and message data is stored in encrypted files on the machine. If you copied those files file to another machine that had iota1k installed, you could then login on that other machine and see your account, contacts and messages.
+This is possible but complicated. All account, contact and message data is stored in encrypted files on the machine where you have iotalk installed. If you copied those files file to another machine that had also iotalk installed, you could then login on that other machine and see your account, contacts and messages.
 
-More information is at https://github.com/xx10t4/iota1k/wiki/User-data
+More information about user data is at https://github.com/xx10t4/iotalk/wiki/User-data
 
 **The roadmap includes plans to allow users to easily sync their accounts across multiple machines.**
