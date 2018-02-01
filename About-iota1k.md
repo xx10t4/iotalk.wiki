@@ -1,1 +1,0 @@
-Moved to https://github.com/xx10t4/iota1k/wiki

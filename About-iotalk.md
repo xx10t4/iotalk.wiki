@@ -1,0 +1,1 @@
+Moved to https://github.com/xx10t4/iotalk/wiki
