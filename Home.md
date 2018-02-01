@@ -3,7 +3,7 @@ iotalk is a completely free, distributed private messaging app that uses the IOT
 ## Why iotalk
 
 ### Privacy
-There are already many encrypted messaging platforms, but **iotalk** is unique in that it uses a completely open source, peer-to-peer, community-based technology - the [IOTA Tangle ](https://learn.iota.org/faq/tangle) - as the storage and delivery infrastructure. This means that there is no commercial entity that has control over or access to your communications. There are no central servers and almost all meta-data - information about who is sending messages to who - is kept private.
+There are already many encrypted messaging platforms, but **iotalk** is unique in that it uses a completely open source, peer-to-peer, community-based technology - the [IOTA Tangle ](https://learn.iota.org/faq/tangle) - as the storage and delivery infrastructure. This means that there is no commercial entity or centralized service that has control over or access to your communications. There are no central servers and all meta-data - information about who is sending messages to who - is private. User can connect to any Tangle node to send and receive messages.
 
 ### Free
 **iotalk** will always be free.
