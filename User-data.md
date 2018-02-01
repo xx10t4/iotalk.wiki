@@ -15,6 +15,8 @@ For each seed that anyone has used to login to iotalk on your computer, there wi
 
 These files are encrypted using the seed that you logged in to iotalk with. They can be copied to another computer that has iotalk installed and then all of your data will be accessible on both computers, though it will get out of sync as son as you send a message from one of the machines. 
 
+The roadmap includes giving users the ability to more easily sync data across multiple devices.
+
 **Important Note 1:** the **names** of these files must stay exactly the same when you copy them to the second computer.
 
 **Important Note 2:** deleting the _accounts.data_ file will make all of the accounts that are tied to that seed completely inaccessible, forever. You can of course always generate a new account using the same seed, but message from the previous account will not be accessible.
