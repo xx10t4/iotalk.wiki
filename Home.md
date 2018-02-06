@@ -21,3 +21,5 @@ To start using **iotalk** all you need is an IOTA seed and an [IOTA node](https:
 3. Log in with an IOTA seed
 4. Add node host and port in Settings
 5. Create an Account and share your Account address with other users to begin sending messages.
+
+**iotalk** is still in early stage development so you will almost certainly run into bugs. Please report issues [here](https://github.com/xx10t4/iotalk/issues). I am also happy to receive Pull Requests.
